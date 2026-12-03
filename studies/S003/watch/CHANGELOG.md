@@ -2,6 +2,9 @@
 
 Re-measured on every release of the 10 harnesses in [S003](../../S003.md) and [S004](../../S004.md). Newest first. Daily run logs: https://github.com/piiiico/agent-errata/actions/workflows/harness-watch.yml
 
+- **2026-12-03** · Qwen Code 0.29.2 → 0.29.3: re-measured, unchanged (S004 total 9,107 → 9,108 tokens, +0.0%). [row](runs/2026-12-03-qwen-0.29.3.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/47057969762)
+- **2026-12-03** · Gemini CLI 0.71.1 → 0.72.0: re-measured, unchanged (S004 total 8,862 → 8,862 tokens, +0.0%). [row](runs/2026-12-03-gemini-0.72.0.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/47057969762)
+- **2026-12-03** · Claude Code 2.1.334 → 2.1.335: re-measured, unchanged (S004 total 12,344 → 12,434 tokens, +0.7%). [row](runs/2026-12-03-claude-2.1.335.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/47057969762)
 - **2026-12-02** · Qwen Code 0.29.1 → 0.29.2: re-measured, unchanged (S004 total 9,109 → 9,107 tokens, -0.0%). [row](runs/2026-12-02-qwen-0.29.2.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/46796378665)
 - **2026-12-02** · Codex CLI 0.172.0 → 0.173.0: re-measured, unchanged (S004 total 9,836 → 9,838 tokens, +0.0%). [row](runs/2026-12-02-codex-0.173.0.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/46796378665)
 - **2026-12-02** · Claude Code 2.1.332 → 2.1.334: re-measured, unchanged (S004 total 12,348 → 12,344 tokens, -0.0%). [row](runs/2026-12-02-claude-2.1.334.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/46796378665)
