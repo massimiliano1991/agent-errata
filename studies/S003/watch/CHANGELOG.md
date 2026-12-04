@@ -2,6 +2,11 @@
 
 Re-measured on every release of the 10 harnesses in [S003](../../S003.md) and [S004](../../S004.md). Newest first. Daily run logs: https://github.com/piiiico/agent-errata/actions/workflows/harness-watch.yml
 
+- **2026-12-04** · Qwen Code 0.29.3 → 0.29.4: re-measured, unchanged (S004 total 9,108 → 9,064 tokens, -0.5%). [row](runs/2026-12-04-qwen-0.29.4.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/47358720565)
+- **2026-12-04** · pi 1.7.0 → 1.8.0: re-measured, unchanged (S004 total 1,447 → 1,447 tokens, +0.0%). [row](runs/2026-12-04-pi-1.8.0.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/47358720565)
+- **2026-12-04** · Crush 0.104.0 → 0.105.0: CHANGED: S004 total 15,403 → 12,921 tokens, -16.1% (tools 30 → 27). [row](runs/2026-12-04-crush-0.105.0.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/47358720565)
+- **2026-12-04** · Codex CLI 0.173.0 → 0.174.0: re-measured, unchanged (S004 total 9,838 → 10,650 tokens, +8.3%). [row](runs/2026-12-04-codex-0.174.0.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/47358720565)
+- **2026-12-04** · Claude Code 2.1.335 → 2.1.336: re-measured, unchanged (S004 total 12,434 → 12,437 tokens, +0.0%). [row](runs/2026-12-04-claude-2.1.336.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/47358720565)
 - **2026-12-03** · Qwen Code 0.29.2 → 0.29.3: re-measured, unchanged (S004 total 9,107 → 9,108 tokens, +0.0%). [row](runs/2026-12-03-qwen-0.29.3.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/47057969762)
 - **2026-12-03** · Gemini CLI 0.71.1 → 0.72.0: re-measured, unchanged (S004 total 8,862 → 8,862 tokens, +0.0%). [row](runs/2026-12-03-gemini-0.72.0.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/47057969762)
 - **2026-12-03** · Claude Code 2.1.334 → 2.1.335: re-measured, unchanged (S004 total 12,344 → 12,434 tokens, +0.7%). [row](runs/2026-12-03-claude-2.1.335.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/47057969762)
