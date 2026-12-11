@@ -322,9 +322,9 @@
    }
   },
   "pi": {
-   "version": "1.9.1",
-   "measured": "2026-12-10",
-   "where": "GitHub Actions linux-x64, run 48666259426",
+   "version": "1.10.0",
+   "measured": "2026-12-11",
+   "where": "GitHub Actions linux-x64, run 48898919002",
    "row": {
     "arms": {
      "a": [
@@ -352,7 +352,7 @@
      }
     },
     "tools": 4,
-    "bytes_b": 5873,
+    "bytes_b": 5876,
     "s004": {
      "total": 1470,
      "tools": 714,
