@@ -2,6 +2,11 @@
 
 Re-measured on every release of the 10 harnesses in [S003](../../S003.md) and [S004](../../S004.md). Newest first. Daily run logs: https://github.com/piiiico/agent-errata/actions/workflows/harness-watch.yml
 
+- **2026-12-16** · Qwen Code 0.30.0 → 0.30.3: CHANGED: S004 total 6,176 → 7,338 tokens, +18.8%. [row](runs/2026-12-16-qwen-0.30.3.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/49700818511)
+- **2026-12-16** · Kilo CLI 7.8.40 → 7.9.0: re-measured, unchanged (S004 total 15,465 → 15,465 tokens, +0.0%). [row](runs/2026-12-16-kilo-7.9.0.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/49700818511)
+- **2026-12-16** · Gemini CLI 0.73.0 → 0.74.0: re-measured, unchanged (S004 total 8,862 → 8,862 tokens, +0.0%). [row](runs/2026-12-16-gemini-0.74.0.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/49700818511)
+- **2026-12-16** · Codex CLI 0.177.4 → 0.178.0: re-measured, unchanged (S004 total 9,938 → 9,918 tokens, -0.2%). [row](runs/2026-12-16-codex-0.178.0.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/49700818511)
+- **2026-12-16** · Claude Code 2.1.347 → 2.1.348: re-measured, unchanged (S004 total 12,532 → 12,584 tokens, +0.4%). [row](runs/2026-12-16-claude-2.1.348.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/49700818511)
 - **2026-12-15** · Claude Code 2.1.346 → 2.1.347: re-measured, unchanged (S004 total 12,532 → 12,532 tokens, +0.0%). [row](runs/2026-12-15-claude-2.1.347.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/49441576919)
 - **2026-12-13** · Qwen Code 0.29.10 → 0.30.0: CHANGED: S004 total 7,494 → 6,176 tokens, -17.6%. [row](runs/2026-12-13-qwen-0.30.0.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/49167593498)
 - **2026-12-12** · Qwen Code 0.29.9 → 0.29.10: re-measured, unchanged (S004 total 7,493 → 7,494 tokens, +0.0%). [row](runs/2026-12-12-qwen-0.29.10.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/49033082395)
