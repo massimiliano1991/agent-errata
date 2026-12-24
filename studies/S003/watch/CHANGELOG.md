@@ -2,6 +2,10 @@
 
 Re-measured on every release of the 10 harnesses in [S003](../../S003.md) and [S004](../../S004.md). Newest first. Daily run logs: https://github.com/piiiico/agent-errata/actions/workflows/harness-watch.yml
 
+- **2026-12-24** · Qwen Code 0.31.0 → 0.31.1: CHANGED: S004 total 6,983 → 7,762 tokens, +11.2% (tools 6 → 8). [row](runs/2026-12-24-qwen-0.31.1.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/51599246855)
+- **2026-12-24** · Kilo CLI 7.11.2 → 7.11.3: re-measured, unchanged (S004 total 15,465 → 15,465 tokens, +0.0%). [row](runs/2026-12-24-kilo-7.11.3.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/51599246855)
+- **2026-12-24** · Crush 1.1.0 → 1.2.0: CHANGED: arm e (CLAUDE.md -> AGENTS.md symlink): content now sent 1x, was 2x; arm f (AGENTS.md -> CLAUDE.md symlink): content now sent 1x, was 2x; S004 total 13,233 → 6,145 tokens, -53.6% (tools 27 → 16). [row](runs/2026-12-24-crush-1.2.0.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/51599246855)
+- **2026-12-24** · Claude Code 2.1.357 → 2.1.358: re-measured, unchanged (S004 total 12,624 → 12,624 tokens, +0.0%). [row](runs/2026-12-24-claude-2.1.358.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/51599246855)
 - **2026-12-23** · Kilo CLI 7.10.0 → 7.11.2: re-measured, unchanged (S004 total 15,465 → 15,465 tokens, +0.0%). [row](runs/2026-12-23-kilo-7.11.2.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/51348584905)
 - **2026-12-23** · Codex CLI 0.179.0 → 0.180.0: re-measured, unchanged (S004 total 9,922 → 9,971 tokens, +0.5%). [row](runs/2026-12-23-codex-0.180.0.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/51348584905)
 - **2026-12-23** · Claude Code 2.1.355 → 2.1.357: re-measured, unchanged (S004 total 12,626 → 12,624 tokens, -0.0%). [row](runs/2026-12-23-claude-2.1.357.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/51348584905)
