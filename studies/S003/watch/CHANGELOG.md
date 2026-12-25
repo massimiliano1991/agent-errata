@@ -2,6 +2,7 @@
 
 Re-measured on every release of the 10 harnesses in [S003](../../S003.md) and [S004](../../S004.md). Newest first. Daily run logs: https://github.com/piiiico/agent-errata/actions/workflows/harness-watch.yml
 
+- **2026-12-25** · Crush 1.2.0 → 1.2.1: re-measured, unchanged (S004 total 6,145 → 6,145 tokens, +0.0%). [row](runs/2026-12-25-crush-1.2.1.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/51795062944)
 - **2026-12-24** · Qwen Code 0.31.0 → 0.31.1: CHANGED: S004 total 6,983 → 7,762 tokens, +11.2% (tools 6 → 8). [row](runs/2026-12-24-qwen-0.31.1.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/51599246855)
 - **2026-12-24** · Kilo CLI 7.11.2 → 7.11.3: re-measured, unchanged (S004 total 15,465 → 15,465 tokens, +0.0%). [row](runs/2026-12-24-kilo-7.11.3.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/51599246855)
 - **2026-12-24** · Crush 1.1.0 → 1.2.0: CHANGED: arm e (CLAUDE.md -> AGENTS.md symlink): content now sent 1x, was 2x; arm f (AGENTS.md -> CLAUDE.md symlink): content now sent 1x, was 2x; S004 total 13,233 → 6,145 tokens, -53.6% (tools 27 → 16). [row](runs/2026-12-24-crush-1.2.0.json) · [run log](https://github.com/massimiliano1991/agent-errata/actions/runs/51599246855)
